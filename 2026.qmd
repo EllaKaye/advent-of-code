@@ -1,0 +1,17 @@
+---
+title: "2026"
+listing:
+  contents: "2026/day"
+  sort: "date"
+  type: table
+  categories: true
+  sort-ui: false
+  filter-ui: false
+  fields: [title, categories]
+include-in-header: 
+  - "assets/listing-no-title.html"
+#  - "assets/hover-second-color.html"
+#  - "assets/hover-third-color.html"
+---
+
+# [2026]{.primary}
