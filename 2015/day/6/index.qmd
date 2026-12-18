@@ -11,7 +11,7 @@ draft: false
 
 [The original challenge](https://adventofcode.com/2015/day/6)
 
-[My data](input){target="_blank"}
+
 
 ## Part 1
 
